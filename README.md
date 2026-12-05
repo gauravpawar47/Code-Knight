@@ -158,6 +158,7 @@ Embark on a warrior's path 🛡️⚔️ to algorithmic mastery with CodeKnight.
 | [3501-maximize-active-section-with-trade-ii](https://github.com/gauravpawar47/Code-Knight/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3502-count-substrings-with-k-frequency-characters-i](https://github.com/gauravpawar47/Code-Knight/tree/master/3502-count-substrings-with-k-frequency-characters-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/gauravpawar47/Code-Knight/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/gauravpawar47/Code-Knight/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3606-coupon-code-validator](https://github.com/gauravpawar47/Code-Knight/tree/master/3606-coupon-code-validator) |
 | [3612-process-string-with-special-operations-i](https://github.com/gauravpawar47/Code-Knight/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/gauravpawar47/Code-Knight/tree/master/3614-process-string-with-special-operations-ii) |
@@ -1769,6 +1770,7 @@ Embark on a warrior's path 🛡️⚔️ to algorithmic mastery with CodeKnight.
 | [3498-reverse-degree-of-a-string](https://github.com/gauravpawar47/Code-Knight/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/gauravpawar47/Code-Knight/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3510-minimum-pair-removal-to-sort-array-ii](https://github.com/gauravpawar47/Code-Knight/tree/master/3510-minimum-pair-removal-to-sort-array-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/gauravpawar47/Code-Knight/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3600-find-the-k-th-character-in-string-game-i](https://github.com/gauravpawar47/Code-Knight/tree/master/3600-find-the-k-th-character-in-string-game-i) |
 | [3612-process-string-with-special-operations-i](https://github.com/gauravpawar47/Code-Knight/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/gauravpawar47/Code-Knight/tree/master/3614-process-string-with-special-operations-ii) |
@@ -2262,6 +2264,7 @@ Embark on a warrior's path 🛡️⚔️ to algorithmic mastery with CodeKnight.
 | [2751-robot-collisions](https://github.com/gauravpawar47/Code-Knight/tree/master/2751-robot-collisions) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/gauravpawar47/Code-Knight/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3445-lexicographically-minimum-string-after-removing-stars](https://github.com/gauravpawar47/Code-Knight/tree/master/3445-lexicographically-minimum-string-after-removing-stars) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/gauravpawar47/Code-Knight/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Brainteaser
 |  |
 | ------- |
