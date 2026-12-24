@@ -910,6 +910,7 @@ Embark on a warrior's path 🛡️⚔️ to algorithmic mastery with CodeKnight.
 | [0189-rotate-array](https://github.com/gauravpawar47/Code-Knight/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/gauravpawar47/Code-Knight/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/gauravpawar47/Code-Knight/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/gauravpawar47/Code-Knight/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/gauravpawar47/Code-Knight/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/gauravpawar47/Code-Knight/tree/master/0342-power-of-four) |
 | [0357-count-numbers-with-unique-digits](https://github.com/gauravpawar47/Code-Knight/tree/master/0357-count-numbers-with-unique-digits) |
@@ -2314,6 +2315,7 @@ Embark on a warrior's path 🛡️⚔️ to algorithmic mastery with CodeKnight.
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/gauravpawar47/Code-Knight/tree/master/0319-bulb-switcher) |
 | [1086-divisor-game](https://github.com/gauravpawar47/Code-Knight/tree/master/1086-divisor-game) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/gauravpawar47/Code-Knight/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
 | [2837-minimum-operations-to-make-the-integer-zero](https://github.com/gauravpawar47/Code-Knight/tree/master/2837-minimum-operations-to-make-the-integer-zero) |
