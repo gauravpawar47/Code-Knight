@@ -191,6 +191,7 @@ Embark on a warrior's path 🛡️⚔️ to algorithmic mastery with CodeKnight.
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/gauravpawar47/Code-Knight/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/gauravpawar47/Code-Knight/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/gauravpawar47/Code-Knight/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/gauravpawar47/Code-Knight/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/gauravpawar47/Code-Knight/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/gauravpawar47/Code-Knight/tree/master/3983-subsequence-after-one-replacement) |
 ## Bit Manipulation
@@ -1058,6 +1059,7 @@ Embark on a warrior's path 🛡️⚔️ to algorithmic mastery with CodeKnight.
 | [3871-count-commas-in-range-ii](https://github.com/gauravpawar47/Code-Knight/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/gauravpawar47/Code-Knight/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/gauravpawar47/Code-Knight/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/gauravpawar47/Code-Knight/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -1828,6 +1830,7 @@ Embark on a warrior's path 🛡️⚔️ to algorithmic mastery with CodeKnight.
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/gauravpawar47/Code-Knight/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3842-toggle-light-bulbs](https://github.com/gauravpawar47/Code-Knight/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/gauravpawar47/Code-Knight/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/gauravpawar47/Code-Knight/tree/master/3894-traffic-signal-color) |
 | [4058-compute-alternating-sum](https://github.com/gauravpawar47/Code-Knight/tree/master/4058-compute-alternating-sum) |
 ## Prefix Sum
 |  |
