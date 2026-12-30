@@ -1,26 +1,23 @@
-import java.util.*;
-
-class Solution {
-    public String kthDistinct(String[] arr, int k) {
-        HashMap<String, Integer> map = new HashMap<>();
-        
-        for (int i = 0; i < arr.length; i++) {
-            map.put(arr[i], map.getOrDefault(arr[i], 0) + 1);
-        }
-
-        for(String str : arr)
+class Solution 
+{
+    public String kthDistinct(String[] arr, int k) 
+    {
+        Map<String, Integer> freq = new HashMap<>();
+        for (String s : arr) 
         {
-            if(map.get(str) == 1)
+            freq.put(s, freq.getOrDefault(s, 0) + 1);
+        }
+        for (String s : arr) 
+        {
+            if (freq.get(s) == 1) 
             {
                 k--;
-            }
-
-            if(k == 0)
-            {
-                return str;
+                if (k == 0)
+                {
+                    return s;
+                } 
             }
         }
-
         return "";
     }
 }
